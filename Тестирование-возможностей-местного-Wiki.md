@@ -120,3 +120,4 @@ null -> Открыто - назначается при создании обра
 И черновик информационной схемы:
 
 ![](https://drive.google.com/open?id=0B_2zmwqTnb3Bc0JDN0JiR1R2blpqQUlLUHRYY0htRGhJYVRr)
+https://drive.google.com/open?id=0B_2zmwqTnb3Bc0JDN0JiR1R2blpqQUlLUHRYY0htRGhJYVRr
